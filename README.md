@@ -28,6 +28,7 @@ Projenin bilgisayarınızda çalışabilmesi için minimum **Python 3.x** yükl�
    
 2. **Dashboard'u Başlatın:**
    `2_DASHBOARD_AC.bat` dosyasını çalıştırın. Tarayıcınız otomatik olarak `http://localhost:8765` adresinde açılacaktır.
+Not: Sisteme yüklenecek dosyaların konumlarının import_to_duckdb dosyasında konumlarının belirtilmesi gerekmektedir. Sistem, bu dosyaları tespit edemediği takdirde otomatik olarak, sistemi veriler olmadan denemenizi sağlayan sentetik bir veritabanı oluşturur.
 
 ## 📄 Lisans
 
